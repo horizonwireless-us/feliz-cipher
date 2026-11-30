@@ -25,6 +25,14 @@
         "c4e705d0"
       ]
     },
+    "52198420": {
+      "sig": "We(32,7392,INPUT)",
+      "nClass": "Ve",
+      "sts": 20787,
+      "aliases": [
+        "5f10f786"
+      ]
+    },
     "80368126": {
       "sig": "EP(3,4223,INPUT)",
       "nClass": "eg",
@@ -2876,7 +2884,8 @@
       "nClass": "Mm",
       "sts": 20786,
       "aliases": [
-        "fcdaf950"
+        "fcdaf950",
+        "e7620c75"
       ]
     }
   }
