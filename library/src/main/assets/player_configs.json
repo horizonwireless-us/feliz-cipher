@@ -41,6 +41,14 @@
         "f9cf1321"
       ]
     },
+    "81440408": {
+      "sig": "dEa(1,5671,INPUT)",
+      "nClass": "mi",
+      "sts": 20790,
+      "aliases": [
+        "db42851b"
+      ]
+    },
     "88917196": {
       "sig": "NQ(2,5969,INPUT)",
       "nClass": "MJ",
@@ -2903,6 +2911,30 @@
       "sts": 20788,
       "aliases": [
         "2250cb79"
+      ]
+    },
+    "05692067": {
+      "sig": "Ea(8,1544,INPUT)",
+      "nClass": "Ca",
+      "sts": 20788,
+      "aliases": [
+        "74513560"
+      ]
+    },
+    "e68c4230": {
+      "sig": "fh(26,8738,INPUT)",
+      "nClass": "eh",
+      "sts": 20789,
+      "aliases": [
+        "a68f836a"
+      ]
+    },
+    "4478f82b": {
+      "sig": "Ka(26,8738,INPUT)",
+      "nClass": "Ja",
+      "sts": 20789,
+      "aliases": [
+        "2b0a67ed"
       ]
     }
   }
