@@ -3029,6 +3029,22 @@
       "aliases": [
         "b3515587"
       ]
+    },
+    "32ecd6ef": {
+      "sig": "Eu(1,1941,INPUT)",
+      "nClass": "qL",
+      "sts": 20802,
+      "aliases": [
+        "ae204376"
+      ]
+    },
+    "1c69a13d": {
+      "sig": "yC(1,1941,INPUT)",
+      "nClass": "tz",
+      "sts": 20802,
+      "aliases": [
+        "1c0f851e"
+      ]
     }
   }
 }
