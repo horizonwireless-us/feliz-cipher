@@ -3053,6 +3053,14 @@
       "aliases": [
         "aabf66bb"
       ]
+    },
+    "66d10d13": {
+      "sig": "bc(10,6440,INPUT)",
+      "nClass": "ow",
+      "sts": 20804,
+      "aliases": [
+        "67fe11e9"
+      ]
     }
   }
 }
